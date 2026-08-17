@@ -1,0 +1,20 @@
+# vsim work.fft_butterfly_scoreboard_tb 
+# Start time: 23:25:55 on Aug 17,2026
+# Loading sv_std.std
+# Loading work.fft_butterfly_scoreboard_tb
+# Loading work.fft_butterfly_top
+# Loading work.fft_controller
+# Loading work.fft_datapath
+add wave sim:/fft_butterfly_scoreboard_tb/uut/*
+run -all
+# ==================================================
+# SIMULATION COMPLETE
+# Passed : 106
+# Failed : 0
+# ==================================================
+# ** Note: $finish    : sim/fft_butterfly_scoreboard_tb.sv(116)
+#    Time: 5335 ns  Iteration: 1  Instance: /fft_butterfly_scoreboard_tb
+# 1
+# Break in Module fft_butterfly_scoreboard_tb at sim/fft_butterfly_scoreboard_tb.sv line 116
+# End time: 23:28:13 on Aug 17,2026, Elapsed time: 0:02:18
+# Errors: 0, Warnings: 0
