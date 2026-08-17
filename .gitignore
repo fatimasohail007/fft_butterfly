@@ -1,3 +1,0 @@
-git rm -r --cached work/ transcript
-git add .gitignore
-git commit -m "Add .gitignore, untrack sim artifacts"
